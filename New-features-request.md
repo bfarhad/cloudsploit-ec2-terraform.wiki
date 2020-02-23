@@ -1,0 +1,1 @@
+Update the solution as docker microservice system based on AWS ECS with proper role for scanning AWS and Azure accounts.
